@@ -11,13 +11,7 @@
   - **Stack:** React, Vite, Tailwind CSS, Supabase, Vercel, Meta WhatsApp Cloud API
   - **Live App:** [cylleneflow.vercel.app](https://cylleneflow.vercel.app/)
 
-- **Cyllene Sleep Track** — Progressive Web App (PWA) for overnight sleep tracking using on-device audio analysis.
-  - **Stack:** TypeScript, React, PWA · **Live Demo:** `[Vercel linkini buraya yapıştır]`
-
-- **RootVillage** — Family tree and village memory Progressive Web App.
-  - **Stack:** TypeScript, React, PWA · **Live Demo:** `[Vercel linkini buraya yapıştır]`
-
----
+ 
 
 ### 🛠 Core Tech Stack
 `React` `TypeScript` `JavaScript` `Vite` `Tailwind CSS` `Supabase (PostgreSQL / RLS)` `Vercel` `REST APIs & Webhooks` `Meta WhatsApp Cloud API` `Python (FastAPI)` `Git / GitHub` `Technical SEO` `Adobe Premiere Pro & After Effects`
