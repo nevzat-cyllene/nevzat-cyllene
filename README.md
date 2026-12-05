@@ -1,16 +1,26 @@
-## Hi there 👋
+### Hi, I'm Nevzat Kıyak 👋
+**Full-Stack Web Developer & AI Automation Builder** focusing on production SaaS applications, AI workflows, and API integrations (React, TypeScript, Vite, Supabase, Vercel, Meta WhatsApp Cloud API).
 
-<!--
-**nevzat-cyllene/nevzat-cyllene** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Flagship Product (Cyllene Flow):** [app.cyllenetech.com.tr](https://app.cyllenetech.com.tr) · 📫 **Contact:** nevzatkyak3@gmail.com
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured Production Projects
+
+- **Cyllene Flow** *(Private SaaS)* — AI-powered WhatsApp & CRM operations assistant for clinics and service businesses. Handles automated lead qualification, appointment scheduling, Meta Cloud API webhooks, Google Identity Services auth, and AI-to-human handoff.
+  - **Stack:** React, Vite, Tailwind CSS, Supabase, Vercel, Meta WhatsApp Cloud API
+  - **Live App:** [app.cyllenetech.com.tr](https://app.cyllenetech.com.tr)
+
+- **Cyllene Sleep Track** — Progressive Web App (PWA) for overnight sleep tracking using on-device audio analysis.
+  - **Stack:** TypeScript, React, PWA · **Live Demo:** `[Vercel linkini buraya yapıştır]`
+
+- **RootVillage** — Family tree and village memory Progressive Web App.
+  - **Stack:** TypeScript, React, PWA · **Live Demo:** `[Vercel linkini buraya yapıştır]`
+
+- **Supabase Pinger** — Centralized Vercel Cron microservice preventing free-tier Supabase hibernation across multiple production projects.
+  - **Stack:** Node.js, Vercel Cron, Supabase
+
+---
+
+### 🛠 Core Tech Stack
+`React` `TypeScript` `JavaScript` `Vite` `Tailwind CSS` `Supabase (PostgreSQL / RLS)` `Vercel` `REST APIs & Webhooks` `Meta WhatsApp Cloud API` `Python (FastAPI)` `Git / GitHub` `Technical SEO` `Adobe Premiere Pro & After Effects`
